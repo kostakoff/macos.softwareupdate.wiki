@@ -1,4 +1,6 @@
-# macos.softwareupdate ansible module
+# Ansible Modules for Managing macOS Updates and Installation
+
+This set of Ansible modules provides automation for controlling macOS updates and installation on remote hosts.
 
 ## Use cases
 
@@ -15,3 +17,12 @@ ansible-galaxy collection install git+git@github.com:kostakoff/macos.softwareupd
 
 * [Install updates](install_updates)
 * [Reinstall macOS](reInstall_macos)
+
+## Advantages
+
+* Automated, repeatable macOS updates and upgrades via Ansible.
+* Centralized control over versioning and timing of updates.
+* Seamless integration into CI/CD and IT orchestration frameworks.
+* Predictable behavior for a fleet of macOS hosts.
+
+> By leveraging these modules, you can streamline and standardize the process of updating and installing macOS versions across multiple machines, ensuring consistency, predictability, and integration into your existing automation pipelines.
